@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T05:19:03.923Z",
+  "updatedAt": "2026-11-29T14:57:19.205Z",
   "storeUrl": "https://casiostore.bhawar.com/collections/watches",
   "stats": {
-    "totalScanned": 427,
-    "totalDiscounted": 12,
-    "inStockDiscounted": 12
+    "totalScanned": 418,
+    "totalDiscounted": 10,
+    "inStockDiscounted": 10
   },
   "items": [
     {
@@ -22,7 +22,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-sheen-she-3051pgl-7a-analog-womens-watch?variant=51261500260633",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/SHE-3051PGL-7A_Seq1.png?v=1757308884",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4147.5
     },
@@ -41,7 +41,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-sn6kgsl-7a?variant=51838292328729",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN6KGSL-7A_1.jpg?v=1767945484",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2747.5
     },
@@ -60,7 +60,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt01gl-7budf-gold-ip-white-analog-womens-watch?variant=50750543036697",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT01GL-7B_Seq1.jpg?v=1751281197",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1997.5
     },
@@ -79,7 +79,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt02bl-1audf-black-analog-womens-watch?variant=50750543495449",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT02BL-1AU.png?v=1751281222",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1747.5
     },
@@ -98,7 +98,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt04l-7a1df-gold-analog-womens-watch?variant=50750550966553",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04L-7A1.png?v=1751281826",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1747.5
     },
@@ -117,26 +117,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt04l-7a2df-white-analog-womens-watch?variant=50750551130393",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04L-7A2.png?v=1751281841",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 1747.5
-    },
-    {
-      "id": "10235354579225_51838294229273",
-      "productId": 10235354579225,
-      "variantId": 51838294229273,
-      "title": "LTP-SN8YL-2B",
-      "variantTitle": null,
-      "sku": "A2508",
-      "series": "Enticer",
-      "price": 1747.5,
-      "originalPrice": 3495,
-      "savings": 1748,
-      "discountPercent": 50,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/ltp-sn8yl-2b?variant=51838294229273",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN8YL-2B_1.jpg?v=1767946471",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1747.5
     },
@@ -155,7 +136,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5yl-3a-womens-watch?variant=51123926040857",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YL-3A_20_1.jpg?v=1754304506",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1647.5
     },
@@ -174,28 +155,9 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5yl-7a-white-analog-womens-watch?variant=51123926335769",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YL-7A_20_1.jpg?v=1754304525",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1647.5
-    },
-    {
-      "id": "9936413425945_50800540123417",
-      "productId": 9936413425945,
-      "variantId": 50800540123417,
-      "title": "EFV-150CL-2AV",
-      "variantTitle": null,
-      "sku": "ED617",
-      "series": "Edifice",
-      "price": 5997,
-      "originalPrice": 9995,
-      "savings": 3998,
-      "discountPercent": 40,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-150cl-2avudf-blue-analog-mens-watch?variant=50800540123417",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-150CL-2AV.png?v=1751283173",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 5997
     },
     {
       "id": "9928124498201_50750357537049",
@@ -212,7 +174,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gmc-b2100d-1adr-black-analog-dial-silver-stainless-steel-solid-one-touch-3-fold-clasp-band-g1631?variant=50750357537049",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GMC-B2100D-1A.png?v=1751278839",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 41996.5
     },
@@ -231,7 +193,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gm-110d-8a-metal-covered-analog-digital-watch?variant=51261498556697",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GM-110D-8A.png?v=1757308745",
-      "updatedAt": "2026-11-29T10:49:03+05:30",
+      "updatedAt": "2026-11-29T20:27:19+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 15396.5
     }
