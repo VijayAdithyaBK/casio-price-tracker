@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T01:02:12.340Z",
+  "updatedAt": "2026-12-02T23:46:18.160Z",
   "storeUrl": "https://casiostore.bhawar.com/collections/watches",
   "stats": {
-    "totalScanned": 394,
-    "totalDiscounted": 5,
-    "inStockDiscounted": 5
+    "totalScanned": 405,
+    "totalDiscounted": 4,
+    "inStockDiscounted": 4
   },
   "items": [
     {
@@ -22,28 +22,9 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-sheen-she-3051pgl-7a-analog-womens-watch?variant=51261500260633",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/SHE-3051PGL-7A_Seq1.png?v=1757308884",
-      "updatedAt": "2026-12-02T06:31:13+05:30",
+      "updatedAt": "2026-12-03T05:16:17+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4147.5
-    },
-    {
-      "id": "9928167522585_50750550966553",
-      "productId": 9928167522585,
-      "variantId": 50750550966553,
-      "title": "LTP-VT04L-7A1",
-      "variantTitle": null,
-      "sku": "A2432",
-      "series": "Enticer",
-      "price": 1747.5,
-      "originalPrice": 3495,
-      "savings": 1748,
-      "discountPercent": 50,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-ltp-vt04l-7a1df-gold-analog-womens-watch?variant=50750550966553",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04L-7A1.png?v=1751281826",
-      "updatedAt": "2026-12-02T06:31:13+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 1747.5
     },
     {
       "id": "9996120457497_51123926335769",
@@ -60,7 +41,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5yl-7a-white-analog-womens-watch?variant=51123926335769",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YL-7A_20_1.jpg?v=1754304525",
-      "updatedAt": "2026-12-02T06:31:13+05:30",
+      "updatedAt": "2026-12-03T05:16:17+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1647.5
     },
@@ -79,7 +60,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gmc-b2100d-1adr-black-analog-dial-silver-stainless-steel-solid-one-touch-3-fold-clasp-band-g1631?variant=50750357537049",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GMC-B2100D-1A.png?v=1751278839",
-      "updatedAt": "2026-12-02T06:31:13+05:30",
+      "updatedAt": "2026-12-03T05:16:17+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 41996.5
     },
@@ -98,7 +79,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gm-110d-8a-metal-covered-analog-digital-watch?variant=51261498556697",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GM-110D-8A.png?v=1757308745",
-      "updatedAt": "2026-12-02T06:31:13+05:30",
+      "updatedAt": "2026-12-03T05:16:17+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 15396.5
     }
