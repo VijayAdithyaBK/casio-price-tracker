@@ -592,11 +592,10 @@
       "originalPrice": 3995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1997.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-18T11:00:30.533Z",
-      "saleEndedAt": "2026-11-18T19:53:49.905Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928162246937_50750543003929": {
       "title": "LTP-VT01GL-1B",
@@ -820,11 +819,10 @@
       "originalPrice": 3695,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1847.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-21T05:23:50.108Z",
-      "saleEndedAt": "2026-11-21T14:05:47.877Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928167293209_50750550737177": {
       "title": "LTP-VT03BL-7B",
@@ -884,11 +882,10 @@
       "originalPrice": 3595,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1797.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-20T00:59:32.484Z",
-      "saleEndedAt": "2026-11-20T08:19:27.824Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10011112309017_51199076860185": {
       "title": "AE-1000W-8AV",
@@ -926,11 +923,10 @@
       "originalPrice": 3595,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1797.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-19T09:47:47.038Z",
-      "saleEndedAt": "2026-11-19T18:48:37.810Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9996118917401_51123922927897": {
       "title": "LTP-SN5YD-2A",
@@ -948,11 +944,10 @@
       "originalPrice": 3595,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1797.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-20T17:29:29.536Z",
-      "saleEndedAt": "2026-11-20T23:37:11.545Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9996117541145_51123917062425": {
       "title": "MTP-SN5YD-2A",
@@ -1208,11 +1203,10 @@
       "originalPrice": 3295,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1647.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-30T03:54:43.959Z",
-      "saleEndedAt": "2026-11-30T14:51:03.944Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9996118589721_51123921158425": {
       "title": "MTP-SN5YL-7A",
@@ -1250,11 +1244,10 @@
       "originalPrice": 3295,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1647.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-25T13:49:47.825Z",
-      "saleEndedAt": "2026-11-25T22:54:41.909Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928160379161_50750538973465": {
       "title": "LTP-1241D-3A",
@@ -2266,11 +2259,10 @@
       "originalPrice": 59995,
       "discountPercent": 30,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 41996.5,
       "highestDiscountEver": 30,
-      "lastSeen": "2026-12-06T11:23:56.175Z",
-      "saleEndedAt": "2026-12-06T19:48:14.275Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928128856345_50750379852057": {
       "title": "GWG-B1000-1A4",
@@ -2832,11 +2824,10 @@
       "originalPrice": 8995,
       "discountPercent": 30,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 6296.5,
       "highestDiscountEver": 30,
-      "lastSeen": "2026-11-06T15:37:46.609Z",
-      "saleEndedAt": "2026-11-06T21:14:23.518Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928110670105_50750267687193": {
       "title": "DW-5610UU-8",
@@ -3054,11 +3045,10 @@
       "originalPrice": 5495,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 2747.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-30T03:54:43.959Z",
-      "saleEndedAt": "2026-11-30T14:51:03.944Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10235354677529_51838294393113": {
       "title": "LTP-SN8YRL-1B",
@@ -3066,11 +3056,10 @@
       "originalPrice": 3795,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1897.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-24T08:06:46.067Z",
-      "saleEndedAt": "2026-11-24T19:53:21.001Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10235354546457_51838294196505": {
       "title": "LTP-SN8YGL-7B",
@@ -3078,11 +3067,10 @@
       "originalPrice": 3795,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1897.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-28T08:48:55.788Z",
-      "saleEndedAt": "2026-11-28T17:19:38.799Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10011114176793_51199082922265": {
       "title": "LF-30W-8A",
@@ -3090,11 +3078,10 @@
       "originalPrice": 2995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1497.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-19T09:47:47.038Z",
-      "saleEndedAt": "2026-11-19T18:48:37.810Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10293141438745_52084356153625": {
       "title": "EFR-574DC-2AV",
@@ -3122,11 +3109,10 @@
       "originalPrice": 11995,
       "discountPercent": 40,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 7197,
       "highestDiscountEver": 40,
-      "lastSeen": "2026-11-23T02:10:07.484Z",
-      "saleEndedAt": "2026-11-23T11:42:15.586Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10293140979993_52084355236121": {
       "title": "BMS-300D-2AV",
@@ -3922,11 +3908,10 @@
       "originalPrice": 2995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1497.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-16T17:51:04.408Z",
-      "saleEndedAt": "2026-11-17T01:29:06.131Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10011114144025_51199082889497": {
       "title": "LF-30W-3A",
@@ -3934,11 +3919,10 @@
       "originalPrice": 2995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1497.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-25T13:49:47.825Z",
-      "saleEndedAt": "2026-11-25T22:54:41.909Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928159232281_50750536745241": {
       "title": "WS-1700H-5AV",
@@ -4186,11 +4170,10 @@
       "originalPrice": 4995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 2497.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-18T11:00:30.533Z",
-      "saleEndedAt": "2026-11-18T19:53:49.905Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10235354579225_51838294229273": {
       "title": "LTP-SN8YL-2B",
@@ -4198,11 +4181,10 @@
       "originalPrice": 3495,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1747.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-29T05:19:03.910Z",
-      "saleEndedAt": "2026-11-29T14:57:19.189Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928159133977_50750536581401": {
       "title": "WS-1500H-5BV",
@@ -5822,11 +5804,10 @@
       "originalPrice": 8295,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 4147.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-12-06T11:23:56.175Z",
-      "saleEndedAt": "2026-12-06T19:48:14.275Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928162279705_50750543036697": {
       "title": "LTP-VT01GL-7B",
@@ -5834,11 +5815,10 @@
       "originalPrice": 3995,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1997.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-30T14:51:03.944Z",
-      "saleEndedAt": "2026-12-01T05:26:46.956Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928167555353_50750550999321": {
       "title": "LTP-VT04D-4A",
@@ -5846,11 +5826,10 @@
       "originalPrice": 3695,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1847.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-20T23:37:11.545Z",
-      "saleEndedAt": "2026-11-21T05:23:50.108Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928167424281_50750550868249": {
       "title": "LTP-VT03GL-4B",
@@ -5858,11 +5837,10 @@
       "originalPrice": 3695,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1847.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-28T00:59:39.878Z",
-      "saleEndedAt": "2026-11-28T08:48:55.788Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928167489817_50750550933785": {
       "title": "LTP-VT03D-7B",
@@ -5870,11 +5848,10 @@
       "originalPrice": 3695,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1847.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-28T17:19:38.800Z",
-      "saleEndedAt": "2026-11-28T23:17:14.222Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928167588121_50750551032089": {
       "title": "LTP-VT04D-1A",
@@ -5906,11 +5883,10 @@
       "originalPrice": 3495,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1747.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-30T03:54:43.959Z",
-      "saleEndedAt": "2026-11-30T14:51:03.944Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928162705689_50750543495449": {
       "title": "LTP-VT02BL-1A",
@@ -5930,11 +5906,10 @@
       "originalPrice": 3495,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1747.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-12-02T01:02:12.328Z",
-      "saleEndedAt": "2026-12-02T23:46:18.148Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928162574617_50750543364377": {
       "title": "LTP-VT01L-7B2",
@@ -5942,11 +5917,10 @@
       "originalPrice": 3295,
       "discountPercent": 50,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 1647.5,
       "highestDiscountEver": 50,
-      "lastSeen": "2026-11-23T23:17:53.614Z",
-      "saleEndedAt": "2026-11-24T08:06:46.067Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "10025409708313_51261498261785": {
       "title": "GW-5000HS-7",
@@ -5966,11 +5940,10 @@
       "originalPrice": 21995,
       "discountPercent": 30,
       "available": true,
-      "isDiscounted": false,
+      "isDiscounted": true,
       "lowestPriceEver": 15396.5,
       "highestDiscountEver": 30,
-      "lastSeen": "2026-12-06T11:23:56.175Z",
-      "saleEndedAt": "2026-12-06T19:48:14.275Z"
+      "lastSeen": "2026-12-10T12:43:30.719Z"
     },
     "9928168636697_50750552506649": {
       "title": "MTP-VT03D-7B",
@@ -6057,5 +6030,5 @@
       "saleEndedAt": "2026-12-05T12:53:04.509Z"
     }
   },
-  "lastRun": "2026-12-09T23:01:49.299Z"
+  "lastRun": "2026-12-10T12:43:33.261Z"
 }
