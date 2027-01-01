@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T09:13:30.908Z",
+  "updatedAt": "2027-01-01T17:54:36.248Z",
   "storeUrl": "https://casiostore.bhawar.com/collections/watches",
   "stats": {
-    "totalScanned": 520,
-    "totalDiscounted": 56,
-    "inStockDiscounted": 56
+    "totalScanned": 511,
+    "totalDiscounted": 52,
+    "inStockDiscounted": 52
   },
   "items": [
     {
@@ -22,7 +22,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-sheen-she-3051pgl-7a-analog-womens-watch?variant=51261500260633",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/SHE-3051PGL-7A_Seq1.png?v=1757308884",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4147.5
     },
@@ -41,7 +41,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-sn6kgl-2a?variant=51838289248537",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN6KGL-2A_1.jpg?v=1767945239",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2497.5
     },
@@ -60,7 +60,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt01gl-7budf-gold-ip-white-analog-womens-watch?variant=50750543036697",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT01GL-7B_Seq1.jpg?v=1751281197",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1997.5
     },
@@ -79,7 +79,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ladies-ltp-vt04d-4adf-watch?variant=50750550999321",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04D-4A.png?v=1751281829",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1847.5
     },
@@ -98,7 +98,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5ygl-2a-analog-womens-watch?variant=51123925582105",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YGL-2A_20_1.jpg?v=1754304485",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1797.5
     },
@@ -117,7 +117,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt04l-7a2df-white-analog-womens-watch?variant=50750551130393",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04L-7A2.png?v=1751281841",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1747.5
     },
@@ -136,28 +136,9 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt04l-7a1df-gold-analog-womens-watch?variant=50750550966553",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT04L-7A1.png?v=1751281826",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1747.5
-    },
-    {
-      "id": "9996120457497_51123926335769",
-      "productId": 9996120457497,
-      "variantId": 51123926335769,
-      "title": "LTP-SN5YL-7A",
-      "variantTitle": null,
-      "sku": "A2448",
-      "series": "Enticer",
-      "price": 1647.5,
-      "originalPrice": 3295,
-      "savings": 1648,
-      "discountPercent": 50,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5yl-7a-white-analog-womens-watch?variant=51123926335769",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YL-7A_20_1.jpg?v=1754304525",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 1647.5
     },
     {
       "id": "9996120260889_51123926040857",
@@ -174,7 +155,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-sn5yl-3a-womens-watch?variant=51123926040857",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN5YL-3A_20_1.jpg?v=1754304506",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:36+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 1647.5
     },
@@ -193,7 +174,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gm-110d-8a-metal-covered-analog-digital-watch?variant=51261498556697",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GM-110D-8A.png?v=1757308745",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 15396.5
     },
@@ -212,7 +193,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/bms-100d-1av?variant=52084353073433",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/BMS-100D-1AV.png?v=1774094347",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 6996.5
     },
@@ -231,7 +212,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/bms-100d-8av?variant=52084353335577",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/BMS-100D-8AV.png?v=1774094449",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 6996.5
     },
@@ -250,28 +231,9 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/bms-300l-5av?variant=52084355596569",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/BMS-300L-5AV.png?v=1774094747",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 6996.5
-    },
-    {
-      "id": "9928161526041_50750541889817",
-      "productId": 9928161526041,
-      "variantId": 50750541889817,
-      "title": "LTP-E412PG-4A",
-      "variantTitle": null,
-      "sku": "A1795",
-      "series": "Enticer",
-      "price": 5836,
-      "originalPrice": 7295,
-      "savings": 1459,
-      "discountPercent": 20,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-ltp-e412pg-4adf-womens-watch?variant=50750541889817",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-E412PG-4A_Seq1.jpg?v=1751281167",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 5836
     },
     {
       "id": "9928161427737_50750541791513",
@@ -288,7 +250,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-e157mrb-1bdf-rose-gold-analog-womens-watch?variant=50750541791513",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-E157MRB-1B_Seq1.jpg?v=1751281162",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 5756
     },
@@ -307,7 +269,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-v300g-1audf-mens-watch?variant=50750496604441",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-V300G-1AU.png?v=1751280320",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4716
     },
@@ -326,7 +288,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-sn7yrl-4a?variant=51838293475609",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN7YRL-4A_1.jpg?v=1767946049",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4236
     },
@@ -345,7 +307,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-1302pe-4av-mens-watch?variant=51199083479321",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-1302PE-4AV.png?v=1755868308",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3996
     },
@@ -364,7 +326,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-vd01b-1bvudf-black-analog-mens-watch?variant=50750496932121",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-VD01B-1BVU.png?v=1751280333",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3356
     },
@@ -383,45 +345,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-vt01gl-3budf-mens-watch?variant=50750500831513",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-VT01GL-3B_Seq1.jpg?v=1751280415",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 3196
-    },
-    {
-      "id": "9928157364505_50750534123801",
-      "productId": 9928157364505,
-      "variantId": 50750534123801,
-      "title": "LWS-2200H-8AV",
-      "variantTitle": null,
-      "sku": "D318",
-      "series": "Casio Classic",
-      "price": 3196,
-      "originalPrice": 3995,
-      "savings": 799,
-      "discountPercent": 20,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-lws-2200h-8avdf-white-digital-unisex-watch?variant=50750534123801",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LWS-2200H-8AV.png?v=1751280894",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
-      "isAllTimeLow": false,
-      "lowestPriceEver": 3196
-    },
-    {
-      "id": "9928147304729_50750496211225",
-      "productId": 9928147304729,
-      "variantId": 50750496211225,
-      "title": "MTP-V300D-1A2",
-      "variantTitle": null,
-      "sku": "A1683",
-      "series": "Enticer",
-      "price": 3196,
-      "originalPrice": 3995,
-      "savings": 799,
-      "discountPercent": 20,
-      "available": true,
-      "url": "https://casiostore.bhawar.com/products/casio-mtp-v300d-1a2udf-black-analog-mens-watch?variant=50750496211225",
-      "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-V300D-1A2_01.jpg?v=1751280311",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3196
     },
@@ -440,7 +364,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-1302d-7a1vdf-white-analog-womens-watch?variant=50750540448025",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-1302D-7A1V.png?v=1751281126",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3196
     },
@@ -459,7 +383,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-1302d-7a2vdf-white-analog-womens-watch?variant=50750540546329",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-1302D-7A2V_01.jpg?v=1751281129",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3196
     },
@@ -478,7 +402,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-1302dd-5avdf-brown-analog-mens-watch?variant=50750492737817",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-1302DD-5AV.png?v=1751280204",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3196
     },
@@ -497,7 +421,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-sn8yrl-2b?variant=51838294688025",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-SN8YRL-2B_1.jpg?v=1767946631",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2656.5
     },
@@ -516,7 +440,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt01d-7budf-womens-watch?variant=50750542905625",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT01D-7B_Seq1.jpg?v=1751281192",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3036
     },
@@ -535,7 +459,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-vt01d-2budf-mens-watch?variant=50750500110617",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-VT01D-2B_Seq1.jpg?v=1751280402",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3036
     },
@@ -554,7 +478,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ws-1800-2a?variant=51890784436505",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/WS-1800-2AV.png?v=1769254250",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2876
     },
@@ -573,7 +497,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-a168xesg-9adf-gold-digital-unisex-watch?variant=50750460494105",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/A168XESG-9A.png?v=1751279805",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2796
     },
@@ -592,7 +516,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-1314d-7avdf-mens-watch?variant=50750492999961",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-1314D-7AV_l_0.jpg?v=1751280216",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:36+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2716
     },
@@ -611,7 +535,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-mtp-vt01l-2budf-blue-analog-mens-watch?variant=50750501060889",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/MTP-VT01L-2B_Seq1.jpg?v=1751280419",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2636
     },
@@ -630,7 +554,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-v009d-7?variant=51572640448793",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-V009D-7EU.png?v=1761705167",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2396
     },
@@ -649,7 +573,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/ltp-v009d-1?variant=51572640416025",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-V009D-1EU.png?v=1761705099",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2396
     },
@@ -668,7 +592,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-la700we-7adf-silver-digital-womens-watch?variant=50750490444057",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LA700WE-7A_front.jpg?v=1751280057",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2156
     },
@@ -687,7 +611,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-ga-1000-1adr-black-analog-digital-mens-watch?variant=50750272504089",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GA-1000-1A_Seq1.png?v=1751277326",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 15996
     },
@@ -706,7 +630,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gst-s110d-1adr-mens-watch?variant=50750401216793",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GST-S110D-1A_l.png?v=1751279678",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 15996
     },
@@ -725,7 +649,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/efb-710sg-2a?variant=51572638777625",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFB-710SG-2AVU.png?v=1761703754",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 14395.5
     },
@@ -744,7 +668,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efb-680d-2bvudf-blue-analog-mens-watch?variant=50800530030873",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFB-680D-2BV_1.png?v=1751282777",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 12595.5
     },
@@ -763,7 +687,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efr-571mdc-1avudf-black-analog-mens-watch?variant=50800535896345",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFR-571MDC-1AV_Seq1.png?v=1751283005",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 10236
     },
@@ -782,7 +706,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-550d-7av-standard-chronograph-mens-watch?variant=51199079383321",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-550D-7AV_Seq1.png?v=1755868191",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 8796
     },
@@ -801,7 +725,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-550d-2av-standard-chronograph-mens-watch?variant=51199079350553",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-550D-2AV_Seq1.png?v=1755868189",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 8796
     },
@@ -820,7 +744,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-550d-1av-mens-watch?variant=51199079153945",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-550D-1AV_Seq1.png?v=1755868186",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 8796
     },
@@ -839,7 +763,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-550l-1av-chronograph-leather-watch?variant=51199079416089",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-550L-1AV_Seq1.png?v=1755868193",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 9445.5
     },
@@ -858,7 +782,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-ga-700-1bdr-black-analog-digital-mens-watch?variant=50750292197657",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GA-700-1B_Seq1.png?v=1751277726",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 8236
     },
@@ -877,7 +801,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-640d-1avudf-black-analog-mens-watch?variant=50800541270297",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-640D-1AVU.png?v=1751283198",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 7196
     },
@@ -896,7 +820,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-efv-640d-2av-mens-watch?variant=51199079907609",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EFV-640D-2AVU.png?v=1755868207",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 7196
     },
@@ -915,7 +839,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-a1000m-1bef-black-digital-unisex-watch?variant=50750547558681",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/A1000M-1B_01.jpg?v=1751281501",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 6796
     },
@@ -934,7 +858,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-g-shock-gmd-s5610bb-1-black-digital-womens-watch?variant=50750392041753",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/GMD-S5610BB-1.png?v=1751279604",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 6396
     },
@@ -953,7 +877,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-edifice-ef-129sg-1avdf-black-analog-mens-watch?variant=50800529539353",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/EF-129SG-1AV.png?v=1751282758",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 7195.5
     },
@@ -972,7 +896,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-a130weg-9a-unisex-watch?variant=51261497868569",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/A130WEG-9A.png?v=1757308699",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 5196
     },
@@ -991,7 +915,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-aq-230ga-5amqydf-brown-analog-digital-unisex-watch?variant=50750484316441",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/AQ-230GA-5AMQY.png?v=1751279922",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4796
     },
@@ -1010,7 +934,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-ltp-vt01g-7budf-womens-watch?variant=50750542971161",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LTP-VT01G-7B_Seq1.jpg?v=1751281194",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 3996
     },
@@ -1029,7 +953,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-aq-230ga-9dhdf-gold-analog-digital-unisex-watch?variant=50800529441049",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/AQ-230GA-9DMQ.png?v=1751282755",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 4315.5
     },
@@ -1048,7 +972,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-aq-230a-4amqy-orange-analog-digital-unisex-watch?variant=50750484054297",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/AQ-230A-4AMQY.png?v=1751279914",
-      "updatedAt": "2027-01-01T14:43:29+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2796
     },
@@ -1067,7 +991,7 @@
       "available": true,
       "url": "https://casiostore.bhawar.com/products/casio-vintage-la680wga-9bdf-gold-digital-womens-watch?variant=50750490345753",
       "image": "https://cdn.shopify.com/s/files/1/0910/0073/3977/files/LA700WE-4A.png?v=1751280045",
-      "updatedAt": "2027-01-01T14:43:30+05:30",
+      "updatedAt": "2027-01-01T23:24:35+05:30",
       "isAllTimeLow": false,
       "lowestPriceEver": 2425.5
     }
